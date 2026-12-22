@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Intraday · Walmart / Telvista</title>
+{% if archivos %}<style>{{ archivos['estilo.css']|safe }}</style>{% else %}<link rel="stylesheet" href="/static/estilo.css">{% endif %}
+</head>
+<body>
+<header><div class="wrap top">
+<div class="brand"><svg width="38" height="38" viewBox="0 0 38 38" aria-hidden="true"><rect width="38" height="38" rx="11" fill="#087e78"/><path d="M8 22v5m7-14v14m7-19v19m7-10v10" stroke="white" stroke-width="3.6" stroke-linecap="round"/><path d="M22 8v7" stroke="#88ede0" stroke-width="3.6" stroke-linecap="round"/></svg><div>Intraday<small>Walmart  /  Telvista</small></div></div>
+<nav id="nav" aria-label="Secciones"></nav>
+<button class="primary" id="cargar"><i data-icon="upload"></i> Cargar datos</button>
+</div></header>
+<main class="wrap">
+<div class="heading"><div><h1 id="title"></h1><div class="subtitle" id="subtitle"></div></div>
+<div class="actions"><label class="control" id="periodo"><i data-icon="calendar"></i><select id="corte" aria-label="Mes y versión"></select></label><button id="exportar" title="Descargar tabla CSV" aria-label="Descargar tabla"><i data-icon="download"></i> <span>Exportar</span></button></div></div>
+<div class="filtros" id="filtros">
+<label class="control"><i data-icon="layers"></i><select id="op" aria-label="Operación"></select></label>
+<label class="control"><i data-icon="chat"></i><select id="canal" aria-label="Canal"></select></label>
+<label class="control"><i data-icon="calendar"></i><select id="dia" aria-label="Día"></select></label>
+<button class="clear" id="limpiar"><i data-icon="rotate"></i> Restablecer</button><div class="clock"><i data-icon="clock"></i> Hora del centro</div>
+</div>
+<section id="vista"></section>
+<footer><span id="origen"></span><button id="guia" class="clear">Guía de carga <i data-icon="arrow"></i></button></footer>
+</main>
+<dialog id="modal"><div class="dialoghead"><h2 id="dtitulo"></h2><button id="cerrar" aria-label="Cerrar"><i data-icon="close"></i></button></div><div id="contenido"></div></dialog>
+<div id="mensaje" role="status" hidden></div>
+<script type="application/json" id="data">{{ datos|tojson }}</script>
+<meta name="wfm" content="{{ token }}">
+{% for js in ['simulador.js','escenario.js','clases.js','panel.js'] %}
+{% if archivos %}<script>{{ archivos[js]|safe }}</script>{% else %}<script src="/static/{{ js }}" defer></script>{% endif %}
+{% endfor %}
+</body></html>

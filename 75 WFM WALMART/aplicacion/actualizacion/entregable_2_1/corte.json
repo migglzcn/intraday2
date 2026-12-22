@@ -1,0 +1,15 @@
+{
+  "insumos": {
+    "datos.json": "dccb1e4522edc17f2712e40a2a405849adca6133734856b509ec42d3b7bc9504",
+    "12. Active List Walmart Diciembre 2026.xlsm": "2f27b189a5047e7ff3058915181fc31bed84cc09bb8a4efbb89a951c1e893d26",
+    "Clases futuras a contratar.xlsx": "8e57697954c2a9901d5b9021503f338d999a7c4ef4ef5b92c83be0912eb44ac5",
+    "Disponibilidades 21 Diciembre.xlsx": "870b61f18aec3026ab4706d14d356b84e420f793cc5379ad65ab8497b452bca5",
+    "Walmart Intraday Telvista Enero 2027 2.0.xlsb": "d12f3abef84ceddf07bd87caba859ec13bf6f515d5ed01f34e353779b25d3f25"
+  },
+  "archivos_internos": {
+    "Active_List_agentes_y_capacitacion.csv": "195fd379c705b2ee15d88096cc6fa6690ca5e10fe5efd7e1bd2ac73ec7a2ceec",
+    "Cambios_internos.csv": "5afa0778342db34b04b3a5acd4997d33419566d42bcdf700d3f94a785fdb491b",
+    "Pendientes_disponibilidad.csv": "ac12d42c2063b202630b7e3c2253ac109d4ea15d11aad89f6b055bb9d444caf3",
+    "Programacion_interna.csv": "2f969c7970a3797f5961333e3734f9ce64c642929015779a4ce6b28e3fa95110"
+  }
+}
